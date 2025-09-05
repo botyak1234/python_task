@@ -1,0 +1,6 @@
+setup.py
+src/product_category.egg-info/PKG-INFO
+src/product_category.egg-info/SOURCES.txt
+src/product_category.egg-info/dependency_links.txt
+src/product_category.egg-info/top_level.txt
+tests/test_product_category.py
